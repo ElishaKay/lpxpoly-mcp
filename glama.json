@@ -1,0 +1,7 @@
+{
+  "name": "lpxpoly-mcp",
+  "description": "MCP server for LPXPoly — AI-powered Polymarket prediction market analysis. Pay per analysis in Bitcoin sats via Lightning.",
+  "version": "1.0.0",
+  "homepage": "https://aiprox.dev",
+  "license": "MIT"
+}

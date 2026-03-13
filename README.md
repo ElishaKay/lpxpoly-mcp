@@ -1,5 +1,9 @@
 # lpxpoly-mcp
 
+<a href="https://glama.ai/mcp/servers/unixlamadev-spec/lpxpoly-mcp">
+<img width="380" height="200" src="https://glama.ai/mcp/servers/unixlamadev-spec/lpxpoly-mcp/badge" />
+</a>
+
 MCP server for [LPXPoly](https://lpxpoly.com) — AI-powered Polymarket prediction market analysis. Find mispriced markets, get edge opportunities, and analyze specific markets. Pay per analysis in Bitcoin sats via Lightning.
 
 ## Install
