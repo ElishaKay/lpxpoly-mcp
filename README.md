@@ -41,6 +41,10 @@ npx lpxpoly-mcp
 - Windows: `%APPDATA%\Claude\claude_desktop_config.json`
 - Linux: `~/.config/claude/claude_desktop_config.json`
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/unixlamadev-spec-lpxpoly-mcp).
+
 ## Tools
 
 | Tool | Description |
